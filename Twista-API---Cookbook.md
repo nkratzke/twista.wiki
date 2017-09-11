@@ -13,17 +13,15 @@ All nodes of a graph can be accessed via the `nodes()` method. This returns a `T
 from twista.analysis import TwistaGraph
 graph = TwistaGraph.load('graph.pickle')
 
-spd_nodes = lambda n: n.category() == 'SPD'
-nodes = graph.nodes().filter(spd_nodes)
+nodes = graph.nodes().filter(lambda n: n.category() == 'SPD')
 ```
 
 # How to select edges
 
-Like nodes, all edges of a graph can be accessed via the `edges()` method. This returns a `TwistaList` which can be filtered by a lambda function. In the following case we select all edges (Twitter interactions) which start in nodes belong to the political party CDU/CSU and end in nodes belonging to the party SPD.
+Like nodes, all edges of a graph can be accessed via the `edges()` method. This returns a `TwistaList` which can be filtered by a lambda function. In the following case we select all edges (Twitter interactions) taking place between nodes of different categories (for instance Twitter accounts of different political parties).
 
 ```
 from twista.analysis import TwistaGraph
 graph = TwistaGraph.load('graph.pickle')
-cdu_spd = lambda e: e.src_node().category() == 'CDU/CSU' and e.dest_node().category() == 'SPD'
-nodes = graph.nodes().filter(cdu_spd)
+nodes = graph.nodes().filter(lambda e: e.src_node().category() != e.dest_node().category())
 ```
