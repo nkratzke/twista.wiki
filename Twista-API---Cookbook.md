@@ -22,5 +22,7 @@ Like nodes, all edges of a graph can be accessed via the `edges()` method. This 
 ```
 from twista.analysis import TwistaGraph
 graph = TwistaGraph.load('graph.pickle')
-nodes = graph.nodes().filter(lambda e: n.src_node().category() == 'CDU/CSU' and n.dest_node().category() == 'SPD')
+nodes = graph.nodes().filter(
+   lambda e: e.src_node().category() == 'CDU/CSU' and e.dest_node().category() == 'SPD'
+)
 ```
