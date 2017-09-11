@@ -13,7 +13,7 @@ All nodes of a graph can be accessed via the `nodes()` method. This returns a `T
 from twista.analysis import TwistaGraph
 graph = TwistaGraph.load('graph.pickle')
 
-nodes = graph.nodes().filter(lambda n: n.category() == 'SPD')
+nodes = graph.edges().filter(lambda n: n.category() == 'SPD')
 ```
 
 # How to select edges
