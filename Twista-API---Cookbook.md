@@ -1,6 +1,9 @@
 # How to load a graph
 
-to be done ...
+```
+from twista.analysis import TwistaGraph
+graph = TwistaGraph.load('graph.pickle')
+```
 
 # How to select nodes
 
