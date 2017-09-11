@@ -1,4 +1,4 @@
-# How to load a graph
+## How to load a graph
 
 All recorded Twitter interactions are encoded in a graph. This graph can be build by recorded tweets using the `twista-build-graph.py` command. Such kind of a graph is stored in the Python serialization (pickle) format and can be loaded from file like that:
 
@@ -9,7 +9,7 @@ graph = TwistaGraph.load('graph.pickle')
 
 This graph can be queried using the Twista API. In most cases, one of the first steps is to select the nodes or the edges of the graph.
 
-# How to select nodes
+## How to select nodes
 
 All nodes of a graph can be accessed via the `nodes()` method. This returns a `TwistaList` which can be filtered by a lambda function. In the following case we select all nodes which belong to the political party SPD.
 
@@ -20,7 +20,7 @@ graph = TwistaGraph.load('graph.pickle')
 nodes = graph.edges().filter(lambda n: n.category() == 'SPD')
 ```
 
-# How to select edges
+## How to select edges
 
 Like nodes, all edges of a graph can be accessed via the `edges()` method. This returns a `TwistaList` which can be filtered by a lambda function. In the following case we select all edges (Twitter interactions) taking place between nodes of different categories (for instance Twitter accounts of different political parties).
 
