@@ -1,5 +1,7 @@
 # How to load a graph
 
+All recorded Twitter interactions are encoded in a graph. This graph can be build by recorded tweets using the `twista-build-graph.py` command. Such kind of a graph is stored in the Python serialization (pickle) format and can be loaded from file like that:
+
 ```
 from twista.analysis import TwistaGraph
 graph = TwistaGraph.load('graph.pickle')
