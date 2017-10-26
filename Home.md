@@ -127,10 +127,18 @@ We can build a graph using this command.
 > twista-build-graph.py --input 'chunk-*.json' --out graph.pickle
 ```
 
+This will build the graph and store it in `graph.pickle`. The following output will be printed to console while this process.
 
+```
+Building graph ... This may take some time ...
+Loading: 100%|██████████████████████████████| 2/2 [00:00<00:00, 23.63it/s]
+Storing graph. This may take some time ...
+Type: MultiDiGraph
+Number of nodes: 104
+Number of edges: 96
+Average degree:   0.9231
+```
  
-TO BE DONE
-
 ## (Optional) 4th STEP: Enriching the Graph with Additional Computable Attributes
 
 TO BE DONE
