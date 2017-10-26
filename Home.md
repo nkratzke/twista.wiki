@@ -14,7 +14,9 @@ These steps are supported by a set of command line tools and a graph processing 
 - **Recording** is supported via the `twista-record.py`command.
 - **Graph building** is supported via the `twista-build-graph.py`command.
 - **Enriching the graph** with additional computable attributes is supported via the `twista-enrich-graph.py`command.
-- And **querying** the resulting graph is done via a special graph API supporting a functional style of programming. 
+- And **querying** the resulting graph is done via a special graph API supporting a functional style of programming.
+
+These commands and the workflow are explained using a simple example. Imagine you would want to record Tweets from and interactions with politicians to get insights into political discussions on social media networks. Just to have an example, we want to record Twitter interactions with politicians of the two largest parties of Germany, the conservative *CDU/CSU* and the social democratic *SPD*. Obviously, other target groups would work as well.
 
 ## Crawling for Twitter Accounts
 
