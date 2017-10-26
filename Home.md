@@ -6,3 +6,11 @@ Twista is a Twitter streaming and analysis command line tool implemented in Pyth
 4. (Maybe to enrich this graph with additional data necessary for analysis. Such kind of additional data might graph metrics like [HITS](https://en.wikipedia.org/wiki/HITS_algorithm), [pagerank](https://en.wikipedia.org/wiki/PageRank), [centrality measures](https://en.wikipedia.org/wiki/Centrality), or [lemmatisation](https://en.wikipedia.org/wiki/Lemmatisation) of Tweet texts, and more ...)
 5. And finally, to **query** this resulting graph.
 
+These steps are supported by a set of command line tools and a graph processing API.
+
+1. Crawling is supported via the `twista-crawl.py` command.
+2. Recording is supported via the `twista-record.py`command.
+3. Graph building is supported via the `twista-build-graph.py`command.
+4. Enriching the graph with additional computable data is supported via the `twista-enrich-graph.py`command.
+5. And querying the resulting graph is done via a special graph API supporting a functional style of programming. 
+
