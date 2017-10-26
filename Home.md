@@ -38,6 +38,12 @@ A typical file that encodes the to be crawled websites may look like so:
 }
 ```
 
+It can be used by the crawl command. The following command will take the `crawl.json` file as crawling input and will search for all Twitter accounts that are referenced in the provided `url`s. The `followed_depth` declaration indicates how many link depths should be followed when crawling the `url`. A `followed_depth` of 0 says, that only the provided `url` is crawled and no follow-up links are followed.
+
+```SH
+twista-crawl.py --crawl crawl.json --out follow.json
+```
+
 TO BE DONE
 
 ## Recording a Public Twitter Stream
