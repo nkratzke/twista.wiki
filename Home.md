@@ -44,10 +44,10 @@ A typical file that encodes the to be crawled websites may look like so:
 }
 ```
 
-It can be used by the crawl command. The following command will take the `crawl.json` file as crawling input and will search for all Twitter accounts that are referenced in the provided `url`s. The `followed_depth` declaration indicates how many link depths should be followed when crawling the `url`. A `followed_depth` of 0 says, that only the provided `url` is crawled and no follow-up links are followed. Provided `url`s must be categorized in order to group found Twitter accounts. In our case, we categorize the `urls` using the party names. Doing so, all found Twitter accounts are categorized according to their party.
+The following shell command will take this `crawl.json` file as crawling input and will search for all Twitter accounts that are referenced in the provided `url`s. The `followed_depth` declaration indicates how many link depths should be followed when crawling the `url`. A `followed_depth` of 0 says, that only the provided `url` is crawled and no follow-up links are followed. Provided `url`s must be categorized in order to group found Twitter accounts. In our case, we categorize the `urls` using the party names. Doing so, all found Twitter accounts are categorized according to their party.
 
 ```SH
-twista-crawl.py --crawl crawl.json --out follow.json
+> twista-crawl.py --crawl crawl.json --out follow.json
 ```
 
 This will create a file `follow.json` that contains all found Twitter screennames. And these Twitter screennames are categorized according to the categories provided in the `crawl.json` file. The (for readability shortened) result may look like so:
