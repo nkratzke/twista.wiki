@@ -77,7 +77,7 @@ The `twista-record.py` command uses this `follow.json` to record Tweets that are
 - `--key`: The Twitter API consumer key.
 - `--secret`: The Twitter API consumer secret.
 - `--token`: The Twitter API access token.
-- `--secret`: The Twitter API access token secret.
+- `--token_secret`: The Twitter API access token secret.
 
 ## 3rd STEP: Building a Graph from Recorded Tweets
 
