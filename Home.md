@@ -18,6 +18,16 @@ These steps are supported by a set of command line tools and a graph processing 
 
 These commands and the workflow are explained using a simple example. Imagine you would want to record Tweets from and interactions with politicians to get insights into political discussions on social media networks. Just to have an example, we want to record Twitter interactions with politicians of the two largest parties of Germany, the conservative *CDU/CSU* and the social democratic *SPD*. Obviously, other target groups would work as well.
 
+## Install Twista
+
+Currently the lastet version of Twista can be only installed the following way:
+
+```SH
+git clone https://github.com/nkratzke/twista.git 
+cd twista
+pip3 install .
+```
+
 ## 1st STEP: Crawling for Twitter Accounts
 
 Your first task would be to identify relevant Twitter accounts to follow. The `twista-crawl.py` command is intended to support this task in a reproducible and automatized way. The command takes two arguments:
