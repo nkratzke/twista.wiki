@@ -44,7 +44,7 @@ It can be used by the crawl command. The following command will take the `crawl.
 twista-crawl.py --crawl crawl.json --out follow.json
 ```
 
-This will create a file ˙follow.json` that contains all found Twitter screennames. And these Twitter screennames are categorized according to the categories provided in the `crawl.json` file. The (shortened) result may look like so:
+This will create a file `follow.json` that contains all found Twitter screennames. And these Twitter screennames are categorized according to the categories provided in the `crawl.json` file. The (for readability shortened) result may look like so:
 
 ```JSON
 {
@@ -53,7 +53,6 @@ This will create a file ˙follow.json` that contains all found Twitter screennam
       "HPFriedrichCSU",
       "groehe",
       "PSchnieder",
-      [...],
       "MichaelKuffer"
    ],
    "SPD": [
@@ -62,7 +61,6 @@ This will create a file ˙follow.json` that contains all found Twitter screennam
       "CPetryMdB",
       "MdB_Ulrike_Bahr",
       "sigmargabriel",
-      [...],
       "KaczmarekOliver"
    ]
 }
