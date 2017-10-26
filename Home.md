@@ -114,6 +114,15 @@ Right now, recording can only be stopped via operator interaction sending a SIGK
  
 ## 3rd STEP: Building a Graph from Recorded Tweets
 
+If you have finished recording (or while recording) it is possible to process these collected chunks of Tweets and render a graph from it. This can be done, using the `twista-build-graph.py` command. It takes the following arguments:
+
+- `--input`: A pattern to select input chunks. Defaults to 'chunk-*.json'. Important: The pattern must be provided as string!
+- `--out`: The output file for the graph. Stored as NetworkX binary file. So, the pickle extension is recommended.
+- `--start-date`: Optional! But if set, only Tweets after this start date will be considered for the graph. The date must be provided in this format `YYYY-MM-DD`.
+- `--end-date`: Optional! But if set, only Tweets before this start date will be considered for the graph. The date must be provided in this format `YYYY-MM-DD`.
+
+
+ 
 TO BE DONE
 
 ## (Optional) 4th STEP: Enriching the Graph with Additional Computable Attributes
