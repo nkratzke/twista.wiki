@@ -20,10 +20,21 @@ These commands and the workflow are explained using a simple example. Imagine yo
 
 ## Crawling for Twitter Accounts
 
-Your first task would be to identify relevant Twitter accounts to follow. The `twista-crawl.py` command is intended to support this task in a reproducible and automatized way. `twista-crawl.py` takes two arguments:
+Your first task would be to identify relevant Twitter accounts to follow. The `twista-crawl.py` command is intended to support this task in a reproducible and automatized way. The command takes two arguments:
 
 - `--crawl`: a JSON file that encodes web pages, that should be crawled for Twitter screennames.
 - `--out`: a JSON file that is written by this command. This file contains all found Twitter screennames. 
+
+A typical file that encodes the to be crawled websites may look like so:
+
+`{
+    "CDU/CSU": [
+        { "url": "https://www.cducsu.de/abgeordnete", "follow_depth": 0 }
+    ],
+    "SPD": [
+        { "url": "http://www.spdfraktion.de/abgeordnete/alle?wp=19&view=grid&old=19", "follow_depth": 0 }
+    ]
+}`
 
 TO BE DONE
 
