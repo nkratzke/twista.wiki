@@ -20,6 +20,8 @@ These commands and the workflow are explained using a simple example. Imagine yo
 
 ## Crawling for Twitter Accounts
 
+Your first task would be to identify relevant Twitter accounts to follow. The `twista-crawl.py` command is intended to support this task in a reproducible way.  
+
 TO BE DONE
 
 ## Recording a Public Twitter Stream
