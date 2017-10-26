@@ -160,8 +160,18 @@ For instance, if we want select the TOP-5 most retweeted politicians, we could w
 from twista.analysis import TwistaGraph
 graph = TwistaGraph.load('graph.pickle')
 
-nodes = graph.nodes().frequencies(on=lambda n: n.out_edges().filter(lambda e: e.is_retweet()).count())
+top = graph.edges()\
+           .filter(lambda e: e.is_retweet())\
+           .frequencies(
+              on=lambda e: e.src_node().screenname,
+              top=5
+           )
 
-for node, retweets in nodes.item():
-    print("%s has been retweeted %i times", node.screenname, retweets)
+print(top)
+```
+
+which would return a dictonary mapping screennames to the amount of recorded retweets:
+
+```
+{'beatrix_vstorch': 13, 'joanacotar': 7, 'georg_pazderski': 6, 'bystronafd': 6, 'joerg_meuthen': 4 }
 ```
