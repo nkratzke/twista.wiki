@@ -1,4 +1,4 @@
-Twista is a Twitter streaming and analysis command line tool implemented in Python 3. It provides measures to record public Twitter streams in a standardized and reproducible way . These recorded Twitter streams can be provided as datasets for data scientists and other kind of researchers. The most common workflow how to use Twista might be the following one:
+Twista is a Twitter streaming and analysis command line tool implemented in Python 3. It provides a toolsuite to record public Twitter streams in a standardized and reproducible way. These recorded Twitter streams can be provided as datasets for data scientists and other kind of researchers. The most common workflow how to use Twista might be the following one:
 
 1. To **crawl** HTML pages for Twitter accounts to identify Twitter accounts that should be observed,
 2. To **record** Tweets (statuses, replies, retweets, replies) for a specified set Twitter accounts (screennames),
