@@ -138,7 +138,10 @@ Number of nodes: 104
 Number of edges: 96
 Average degree:   0.9231
 ```
- 
+
+> **Warning!** Depending on the amount of recorded Tweets it can take some time, to render and store the graph to disk. Twista has been used to record over four months Tweets of the German Federal Election Campaigns of 2017. To process the 10 GB of Twitter raw data resulted in graph of about 300 MB in size and took (depending on the machine) approximately 10 or 15 minutes.
+
+
 ## (Optional) 4th STEP: Enriching the Graph with Additional Computable Attributes
 
 TO BE DONE
