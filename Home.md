@@ -148,4 +148,20 @@ TO BE DONE
 
 ## 5th STEP: Analyzing the Graph using the Twista-API
 
-TO BE DONE
+Twista provides an Python API to analyze the graph. Twista can be used alongside data analytic frameworks like [Jupyter Notebook](http://jupyter.org/). The basic process for analysis of a Twista graph is 
+
+1. to load the graph,
+2. select nodes or edges of interest, 
+3. and to process these entities according to the question of interest.
+
+For instance, if we want select the TOP-5 most retweeted politicians, we could write the following.
+
+```Python
+from twista.analysis import TwistaGraph
+graph = TwistaGraph.load('graph.pickle')
+
+nodes = graph.nodes().frequencies(on=lambda n: n.out_edges().filter(lambda e: e.is_retweet()).count())
+
+for node, retweets in nodes.item():
+    print("%s has been retweeted %i times", node.screenname, retweets)
+```
