@@ -151,6 +151,8 @@ Average degree:   0.9231
 
 > **Warning!** Depending on the amount of recorded Tweets it can take some time, to render and store the graph to disk. Twista has been used to record over four months Tweets of the German Federal Election Campaigns of 2017. To process the 10 GB of Twitter raw data resulted in graph of about 300 MB in size and took (depending on the machine) approximately 10 or 15 minutes.
 
+> This dataset is open access and available here: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.835735.svg)](https://doi.org/10.5281/zenodo.835735)
+
 
 ## (Optional) 4th STEP: Enriching the Graph with Additional Computable Attributes
 
