@@ -90,6 +90,26 @@ twista-record.py \
   --token_secret <ACCESS TOKEN SECRET>
 ```
 
+Then you will see a command line output indicating that Twista is identifying Twitter IDs of the screennames.
+
+```
+Identifying user AndiScheuer as id 50315139
+Identifying user matthiasbartke as id 3376953843
+Identifying user poschmann as id 34253515
+Identifying user thomashitschler as id 292151515
+...
+```
+
+After finishing this step, `twista-record.py` will start to record all Tweets related to these identified accounts. The current Tweets will be printed to console as feedback for the operator the recording is working. However, the Tweets will also be recorded into files. `twista-record.py` stores up to 1000 Tweets into one chunk. These chunks of Tweets get a random UUID.
+
+```
+chunk-3e26b689-c4ff-43d0-8323-891b618cbc31.json
+```
+
+Every 1000 Tweets a new chunk file is generated and stored to disk. This will also happen if data connection problems occur. So, already recorded Tweets are never lost. In these cases, a chunk file may contain less than 1000 Tweets. In case of errors, Twista will automatically try to establish a new connection to the Twitter Streaming API, so that unattended recording is possible. 
+
+Twista recorded successfully over four months 10 GB of data while the German Federal Election Campaigns of 2017 without any operator interaction!
+ 
 ## 3rd STEP: Building a Graph from Recorded Tweets
 
 TO BE DONE
