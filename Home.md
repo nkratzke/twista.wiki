@@ -108,7 +108,7 @@ chunk-3e26b689-c4ff-43d0-8323-891b618cbc31.json
 
 Every 1000 Tweets a new chunk file is generated and stored to disk. This will also happen if data connection problems occur. So, already recorded Tweets are never lost. In these cases, a chunk file may contain less than 1000 Tweets. In case of errors, Twista will automatically try to establish a new connection to the Twitter Streaming API, so that unattended recording is possible. 
 
-Twista recorded successfully over four months 10 GB of data while the German Federal Election Campaigns of 2017 without any operator interaction!
+> Twista recorded successfully over four months 10 GB of data while the German Federal Election Campaigns of 2017 without any operator interaction!
  
 ## 3rd STEP: Building a Graph from Recorded Tweets
 
