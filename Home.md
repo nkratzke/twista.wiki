@@ -121,6 +121,12 @@ If you have finished recording (or while recording) it is possible to process th
 - `--start-date`: Optional! But if set, only Tweets after this start date will be considered for the graph. The date must be provided in this format `YYYY-MM-DD`.
 - `--end-date`: Optional! But if set, only Tweets before this start date will be considered for the graph. The date must be provided in this format `YYYY-MM-DD`.
 
+We can build a graph using this command.
+
+```SH
+> twista-build-graph.py --input 'chunk-*.json' --out graph.pickle
+```
+
 
  
 TO BE DONE
