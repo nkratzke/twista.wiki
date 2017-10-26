@@ -27,7 +27,8 @@ Your first task would be to identify relevant Twitter accounts to follow. The `t
 
 A typical file that encodes the to be crawled websites may look like so:
 
-```{
+```JSON
+{
     "CDU/CSU": [
         { "url": "https://www.cducsu.de/abgeordnete", "follow_depth": 0 }
     ],
