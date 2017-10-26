@@ -175,3 +175,33 @@ which would return a dictonary mapping screennames to the amount of recorded ret
 ```
 {'beatrix_vstorch': 13, 'joanacotar': 7, 'georg_pazderski': 6, 'bystronafd': 6, 'joerg_meuthen': 4 }
 ```
+
+If we are furthermore interested by whom these TOP accounts are influenced we could do something like this:
+
+```Python
+nodes = graph.nodes().filter(lambda n: n.screenname in top.keys())
+for node in nodes:
+    influenced = set(node.in_edges().map(lambda e: e.src_node().screenname))
+    print("User " + node.screenname)
+    print("is influenced by " + str(influenced))
+    print("")
+```
+
+which would produce an output like this here:
+
+```
+User joerg_meuthen
+is influenced by {'nf_freiheit', 'halmacker'}
+
+User afdimbundestag
+is influenced by {'mirapi_nrw'}
+
+User bystronafd
+is influenced by {'medienarbeiter'}
+
+User joanacotar
+is influenced by {'medienarbeiter'}
+
+User beatrix_vstorch
+is influenced by {'kranzmarkus', 'karl___martell', 'uwebecher', 'otto5699', 'atombe5'}
+```
