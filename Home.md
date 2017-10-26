@@ -218,4 +218,4 @@ User beatrix_vstorch
 is influenced by {'kranzmarkus', 'karl___martell', 'uwebecher', 'otto5699', 'atombe5'}
 ```
 
-A more in depth introduction the the Twista API will be provided [here](wiki/Twista-API---Cookbook)
+A more in depth introduction for the Twista API will be provided [here](wiki/Twista-API---Cookbook)
