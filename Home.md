@@ -154,7 +154,7 @@ Twista provides an Python API to analyze the graph. Twista can be used alongside
 2. select nodes or edges of interest, 
 3. and to process these entities according to the question of interest.
 
-For instance, if we want select the TOP-5 most retweeted politicians, we could write the following.
+For instance, if we want select the TOP-5 most retweeted Twitter accounts, we could write the following.
 
 ```Python
 from twista.analysis import TwistaGraph
