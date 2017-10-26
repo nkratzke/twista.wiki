@@ -100,7 +100,7 @@ Identifying user thomashitschler as id 292151515
 ...
 ```
 
-After finishing this step, `twista-record.py` will start to record all Tweets related to these identified accounts. The current Tweets will be printed to console as feedback for the operator the recording is working. However, the Tweets will also be recorded into files. `twista-record.py` stores up to 1000 Tweets into one chunk. These chunks of Tweets get a random UUID.
+After finishing this step, `twista-record.py` will start to record all Tweets related to these identified accounts. The current Tweets will be printed to console as feedback for the operator the recording is working. However, the Tweets will also be recorded into files. `twista-record.py` stores up to 1000 consecutive Tweets into one chunk. Each of these chunk of Tweets get a random UUID.
 
 ```
 chunk-3e26b689-c4ff-43d0-8323-891b618cbc31.json
