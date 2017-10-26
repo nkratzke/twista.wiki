@@ -30,10 +30,16 @@ A typical file that encodes the to be crawled websites may look like so:
 ```JSON
 {
     "CDU/CSU": [
-        { "url": "https://www.cducsu.de/abgeordnete", "follow_depth": 0 }
+        { 
+          "url": "https://www.cducsu.de/abgeordnete", 
+          "follow_depth": 0 
+        }
     ],
     "SPD": [
-        { "url": "http://www.spdfraktion.de/abgeordnete/alle?wp=19&view=grid&old=19", "follow_depth": 0 }
+        { 
+          "url": "http://www.spdfraktion.de/abgeordnete/alle?wp=19&view=grid&old=19", 
+          "follow_depth": 0 
+        }
     ]
 }
 ```
