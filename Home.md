@@ -52,16 +52,11 @@ This will create a file `follow.json` that contains all found Twitter screenname
       "JoWadephul",
       "HPFriedrichCSU",
       "groehe",
-      "PSchnieder",
-      "MichaelKuffer"
    ],
    "SPD": [
-      "edrossmann",
-      "baerbelkofler",
       "CPetryMdB",
       "MdB_Ulrike_Bahr",
-      "sigmargabriel",
-      "KaczmarekOliver"
+      "sigmargabriel"
    ]
 }
 ```
