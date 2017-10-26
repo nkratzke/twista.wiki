@@ -27,14 +27,15 @@ Your first task would be to identify relevant Twitter accounts to follow. The `t
 
 A typical file that encodes the to be crawled websites may look like so:
 
-`{
+```{
     "CDU/CSU": [
         { "url": "https://www.cducsu.de/abgeordnete", "follow_depth": 0 }
     ],
     "SPD": [
         { "url": "http://www.spdfraktion.de/abgeordnete/alle?wp=19&view=grid&old=19", "follow_depth": 0 }
     ]
-}`
+}
+```
 
 TO BE DONE
 
