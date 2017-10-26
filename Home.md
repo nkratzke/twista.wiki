@@ -1,3 +1,5 @@
+## Introduction
+
 Twista is a Twitter streaming and analysis command line tool implemented in Python 3. It provides a toolsuite to record public Twitter streams in a standardized and reproducible way. These recorded Twitter streams can be provided as datasets for data scientists and other kind of researchers. The most common workflow how to use Twista might be the following one:
 
 1. To **crawl** HTML pages for Twitter accounts to identify accounts that should be observed.
@@ -14,3 +16,22 @@ These steps are supported by a set of command line tools and a graph processing 
 - **Enriching the graph** with additional computable attributes is supported via the `twista-enrich-graph.py`command.
 - And **querying** the resulting graph is done via a special graph API supporting a functional style of programming. 
 
+## Crawling for Twitter Accounts
+
+TO BE DONE
+
+## Recording a Public Twitter Stream
+
+TO BE DONE
+
+## Building a Graph from Recorded Tweets
+
+TO BE DONE
+
+## Enriching the Graph with Additional Computable Attributes
+
+TO BE DONE
+
+## Analyzing the Graph using the Twista-API
+
+TO BE DONE
