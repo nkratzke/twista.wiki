@@ -44,7 +44,7 @@ for text in set(texts):
     print(text + "\n")
 ```
 
-Because a Tweet can be re-tweeted more than one time, the content of re-tweeted Tweets might occur multiple times. So, for a redundancy free text corpus of Tweets it might be helpful to handle the result of the graph as `set`.
+Because a Tweet can be re-tweeted more than once, the content of re-tweeted Tweets might occur multiple times. So, for a redundancy free text corpus of Tweets it might be helpful to handle the result of the graph as `set`.
 This will generate a console output like this one:
 
 ```
