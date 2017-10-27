@@ -158,7 +158,7 @@ Average degree:   0.9231
 
 TO BE DONE
 
-## 5th STEP: Analyzing the Graph using the Twista-API [THERE IS WIKI, TOO](wiki/Twista-API---Cookbook)
+## 5th STEP: Analyzing the Graph using the Twista-API ([THERE IS AN API-COOKBOOK](wiki/Twista-API---Cookbook))
 
 Twista provides an Python API to analyze the graph. Twista can be used alongside data analytic frameworks like [Jupyter Notebook](http://jupyter.org/). The basic process for analysis of a Twista graph is 
 
