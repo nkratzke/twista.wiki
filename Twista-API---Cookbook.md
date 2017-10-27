@@ -55,3 +55,20 @@ Wie Gabriel und Schröder Steudtner freibekamen https://t.co/ywsXUWRXzS
 
 ...
 ```
+
+## How to get a text corpus only from a subset of the graph
+
+That is not much more complicated than to retrieve a complete text corpus. We only have to filter the retrieved edges. For instance, if we are only interested in getting the content of replies (maybe because we are interested to investigate hate-speech phenomenons), than we could do the following.
+
+```Python
+from twista.analysis import TwistaGraph
+graph = TwistaGraph.load('graph.pickle')
+
+# NOW WITH A FILTER ON REPLIES
+texts = graph.edges()\
+    .filter(lambda e: e.is_reply())\
+    .map(lambda e: e.text)
+
+for text in texts:
+    print(text + "\n")
+```
