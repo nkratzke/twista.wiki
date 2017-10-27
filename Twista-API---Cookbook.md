@@ -29,3 +29,29 @@ graph = TwistaGraph.load('graph.pickle')
 nodes = graph.nodes()\
              .filter(lambda e: e.src_node().category() != e.dest_node().category())
 ```
+
+## How to get a text corpus from all recorded Tweets
+
+This might be an interesting use case for __natural language processing__ (NLP) experts, that are interested to retrieve a text corpus from a graph. Each edge has a `text` attribute that contains the content of a Tweet as an UTF-8 string.
+
+```Python
+from twista.analysis import TwistaGraph
+graph = TwistaGraph.load('graph.pickle')
+
+texts = graph.edges().map(lambda e: e.text)
+
+for text in set(texts):
+    print(text + "\n")
+```
+
+Because a Tweet can be re-tweeted more than one time, the content of re-tweeted Tweets might occur multiple times. So, for a redundancy free text corpus of Tweets it might be helpful to handle the result of the graph as `set`.
+This will generate a console output like this one:
+
+```
+RT @CDU_Brandenburg: Kreisreform? Keine Ahnung! Fragen und Ideen zur Erneuerung der SPD kann man an den designierten Generalsekretär... htt…
+
+RT @kahrs: was macht merkel so?
+Wie Gabriel und Schröder Steudtner freibekamen https://t.co/ywsXUWRXzS
+
+...
+```
