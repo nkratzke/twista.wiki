@@ -32,19 +32,17 @@ nodes = graph.nodes()\
 
 ## How to get a text corpus from all recorded Tweets
 
-This might be an interesting use case for __natural language processing__ (NLP) experts, that are interested to retrieve a text corpus from a graph. Each edge has a `text` attribute that contains the content of a Tweet as an UTF-8 string.
+This might be an interesting use case for __natural language processing__ (NLP) experts, that are interested to retrieve a text corpus from a graph. This will return all texts of recorded tweets.
 
 ```Python
 from twista.analysis import TwistaGraph
 graph = TwistaGraph.load('graph.pickle')
 
-texts = graph.edges().map(lambda e: e.text)
-
-for text in set(texts):
+for text in graph.corpus().unique():
     print(text + "\n")
 ```
 
-Because a Tweet can be re-tweeted more than once, the content of re-tweeted Tweets might occur multiple times. So, for a redundancy free text corpus of Tweets it might be helpful to handle the result of the graph as `set`.
+Because a Tweet can be re-tweeted more than once, the content of re-tweeted Tweets might occur multiple times. So, for a redundancy free text corpus of Tweets it might be helpful to apply the `unique()` to the result of the corpus.
 This will generate a console output like this one:
 
 ```
@@ -58,17 +56,16 @@ Wie Gabriel und Schröder Steudtner freibekamen https://t.co/ywsXUWRXzS
 
 ## How to get a text corpus only from a subset of the graph
 
-That is not much more complicated than to retrieve a complete text corpus. We only have to filter the retrieved edges. For instance, if we are only interested in getting the content of replies (maybe because we are interested to investigate hate-speech phenomenons), than we could do the following.
+That is only slightly more complicated than to retrieve a complete text corpus. We only have to filter the graph. For instance, if we are only interested in getting the content of replies to nodes that have been labeled as 'SPD' (maybe because we are interested to investigate party-specific hate-speech phenomenons), than we could do the following:
 
 ```Python
 from twista.analysis import TwistaGraph
 graph = TwistaGraph.load('graph.pickle')
 
-# NOW WITH A FILTER ON REPLIES
-texts = graph.edges()\
-    .filter(lambda e: e.is_reply())\
-    .map(lambda e: e.text)
-
-for text in texts:
-    print(text + "\n")
+# NOW WITH A FILTER
+reply_corpus = graph.corpus(of=lambda e: e.is_reply(), dest=lambda n: n.category() == 'SPD')
+for text in reply_corpus:
+    print(text)
 ```
+
+This will return all texts of replies to nodes of the 'SPD'.
