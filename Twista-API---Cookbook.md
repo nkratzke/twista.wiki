@@ -42,7 +42,7 @@ for text in graph.corpus().unique():
     print(text + "\n")
 ```
 
-Because a Tweet can be re-tweeted more than once, the content of re-tweeted Tweets might occur multiple times. So, for a redundancy free text corpus of Tweets it might be helpful to apply the `unique()` to the result of the corpus.
+Because a Tweet can be re-tweeted more than once, the content of re-tweeted Tweets might occur multiple times. So, for a redundancy free text corpus of Tweets it might be helpful to apply the `unique()` method to the result of the corpus.
 This will generate a console output like this one:
 
 ```
