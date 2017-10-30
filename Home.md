@@ -167,6 +167,22 @@ For analysis it might be necessary to have additional attributes in the graph. T
 
 This graph enriching is demonstrated using the `--propagate-tags` option. Imagine, we want to know, which re-tweeter re-tweet what political party? This can be done, using the `--propagate-tags` option. Remember, in step 1 crawled for politicians of specific parties and get a `follow.json` file. Exactly this file can be used to label the graph. Each screenname in `follow.json` is searched in the graph, the corresponding node is labeled with the category encoded in `follow.json` (this was the party of the politician). And then every re-tweeting edge is followed and the label is propagated to re-tweeting nodes.
 
+```SH
+twista-enrich-graph.py --input graph.pickle --propagate-tags follow.json --out labeled-graph.pickle 
+```
+
+This will generate some output like this one here:
+
+```
+Initial tagging pernstberger with tag SPD
+Initial tagging sibyllepfeiffer with tag CDU/CSU
+...
+Tag propagating round 1
+Processing nodes:  18%|████████                               | 60/329 [00:59<04:26,  1.01it/s]
+```
+
+After this operation, each node has a `category()` method, that can be called to determine, what labels this account is re-tweeting predominantly (in case of parties, what party preferences this account might have). You can also call the `categoryp()` method, to get a relative distribution of re-tweeted labels - which can be particulary useful if the account is not re-tweeting stringently.
+
 ## 5th STEP: Analyzing the Graph using the Twista-API ([THERE IS AN API-COOKBOOK](wiki/Twista-API---Cookbook))
 
 Twista provides an Python API to analyze the graph. Twista can be used alongside data analytic frameworks like [Jupyter Notebook](http://jupyter.org/). The basic process for analysis of a Twista graph is 
