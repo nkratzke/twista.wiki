@@ -165,7 +165,7 @@ For analysis it might be necessary to have additional attributes in the graph. T
 - `--lemmatize` lemmatizes all Tweet texts using part-of-speech tagging (Treetagger)
 - `--propagate-tags` labels an initial set of nodes and propagate these labels along retweeting edges
 
-This graph enriching is demonstrated using the `--propagate-tags` option. Imagine, we want to know, which re-tweeter re-tweet what political party? This can be done, using the `--propagate-tags` option. Remember, in step 1 crawled for politicians of specific parties and get a `follow.json` file. Exactly this file can be used to label the graph. Each screenname in `follow.json` is searched in the graph, the corresponding node is labeled with the category encoded in `follow.json` (this was the party of the politician). And then every re-tweeting edge is followed and the label is propagated to re-tweeting nodes.
+This graph enriching is demonstrated using the `--propagate-tags` option. Imagine, we want to know, which re-tweeter re-tweets what political party? This can be done, using the `--propagate-tags` option. Remember, in step 1 we crawled for politicians of specific parties and get a `follow.json` file. Exactly this file can be used to label the graph. Each screenname in `follow.json` is searched in the graph, the corresponding node is labeled with the category encoded in `follow.json` (this was the party of the politician). And then every re-tweeting edge is followed and the label is propagated to re-tweeting nodes.
 
 ```SH
 twista-enrich-graph.py --input graph.pickle --propagate-tags follow.json --out labeled-graph.pickle 
