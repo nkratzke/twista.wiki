@@ -156,7 +156,16 @@ Average degree:   0.9231
 
 ## (Optional) 4th STEP: Enriching the Graph with Additional Computable Attributes
 
-TO BE DONE
+For analysis it might be necessary to have additional attributes in the graph. Therefore, the graph can be enriched with the following attributes.
+
+- `--hits` Calculates the [HITS](https://en.wikipedia.org/wiki/HITS_algorithm) metric (hub, authority) for each node (Twitter account)
+- `--pagerank` Calculates the [pagerank](https://en.wikipedia.org/wiki/PageRank) metric for each node
+- `--degree-centrality` Calculates the in-degree, and out-degree [centrality](https://en.wikipedia.org/wiki/Centrality) for each node
+- `--betweenness-centrality` Calculates the betweenness centrality for each node
+- `--lemmatize` lemmatizes all Tweet texts using part-of-speech tagging (Treetagger)
+- `--propagate-tags` labels an initial set of nodes and propagate these labels along retweeting edges
+
+This graph enriching is demonstrated using the `--propagate-tags` option. Imagine, we want to know, which re-tweeter re-tweet what political party? This can be done, using the `--propagate-tags` option. Remember, in step 1 crawled for politicians of specific parties and get a `follow.json` file. Exactly this file can be used to label the graph. Each screenname in `follow.json` is searched in the graph, the corresponding node is labeled with the category encoded in `follow.json` (this was the party of the politician). And then every re-tweeting edge is followed and the label is propagated to re-tweeting nodes.
 
 ## 5th STEP: Analyzing the Graph using the Twista-API ([THERE IS AN API-COOKBOOK](wiki/Twista-API---Cookbook))
 
