@@ -68,4 +68,4 @@ for text in reply_corpus:
     print(text)
 ```
 
-This will return all texts of replies to nodes of the 'SPD'.
+This will return all texts of replies to nodes with a proximity to the party 'SPD'.
