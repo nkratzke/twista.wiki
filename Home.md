@@ -20,7 +20,7 @@ These commands and the workflow are explained using a simple example. Imagine yo
 
 ## Install Twista
 
-Currently the lastet version of Twista can be only installed the following way:
+Currently, Twista can be only installed the following way (latest version):
 
 ```SH
 git clone https://github.com/nkratzke/twista.git 
