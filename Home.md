@@ -25,7 +25,7 @@ Currently the lastet version of Twista can be only installed the following way:
 ```SH
 git clone https://github.com/nkratzke/twista.git 
 cd twista
-pip3 install .
+python3 setup.py install
 ```
 
 ## 1st STEP: Crawling for Twitter Accounts
